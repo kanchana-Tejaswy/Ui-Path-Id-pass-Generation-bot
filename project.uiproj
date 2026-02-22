@@ -1,0 +1,6 @@
+{
+  "Name": "ui path id card generation bot",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
