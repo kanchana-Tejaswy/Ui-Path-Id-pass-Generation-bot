@@ -4,7 +4,15 @@
   "description": "Blank Process",
   "main": "Main.xaml",
   "dependencies": {
-    "UiPath.System.Activities": "[25.10.4]"
+    "BalaReva.EasyDataTable.Activities": "[5.0.0]",
+    "BalaReva.EasyExcel.Activities": "[32.0.0]",
+    "BalaReva.EasyImage.Activities": "[3.0.1]",
+    "BalaReva.EasyOutlook.Activities": "[3.0.0]",
+    "BalaReva.EasyPowerPoint.Activities": "[11.0.0]",
+    "BalaReva.EasyText.Activities": "[3.0.1]",
+    "UiPath.System.Activities": "[25.10.4]",
+    "UiPath.UIAutomation.Activities": "[26.1.0-preview]",
+    "UiPath.UIAutomation.Activities.Design.RecoveryPanel": "[24.12.5-preview]"
   },
   "webServices": [],
   "entitiesStores": [],
